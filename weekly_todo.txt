@@ -1,0 +1,2 @@
+- Reagents Paper: Studied the `>>` sequence operator, investigating how combinators are expanded and flattened at the programming language level.
+- CQS Project: Implemented the command/query separation layer as part of the Concurrent Programming coursework.
